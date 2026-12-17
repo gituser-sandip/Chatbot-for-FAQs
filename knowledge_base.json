@@ -1,110 +1,209 @@
 [
   {
-    "question": "How many tasks do I need to complete for the certificate?",
+    "question": "What should I check if my laptop or phone will not turn on?",
     "aliases": [
-      "What is the minimum number of tasks?",
-      "How many projects should I finish?",
-      "Can I complete two tasks or do I need three?"
+      "My device will not start",
+      "My computer has no power",
+      "My phone is completely dead"
     ],
-    "answer": "The brief is inconsistent: one section says to complete any 2 or 3 tasks, while the completion note says a minimum of two or three. Please confirm the exact certificate requirement with your internship coordinator before submitting."
+    "answer": "Check the power outlet and use a compatible charger or power cable. If the battery may be empty, leave it connected for a short while and look for a charging light. Follow the manufacturer's restart instructions. Do not open the device; if it still will not start, arrange qualified service."
   },
   {
-    "question": "What AI tasks are listed in the brief?",
+    "question": "Why is my laptop running slowly?",
     "aliases": [
-      "Which projects can I choose?",
-      "What are the four artificial intelligence tasks?",
-      "Tell me the available internship tasks"
+      "My computer is very slow",
+      "My laptop takes a long time to open apps",
+      "How can I speed up a slow laptop?"
     ],
-    "answer": "The brief lists a language translation tool, an FAQ chatbot, AI music generation, and object detection with tracking. It says to complete tasks from your domain."
+    "answer": "Save your work and restart the laptop, close apps and browser tabs you are not using, and check available storage in system settings. Install operating-system and app updates through their built-in settings. Avoid unfamiliar cleanup or driver-update tools."
   },
   {
-    "question": "How should I submit my completed project?",
+    "question": "What should I do if my device will not connect to Wi-Fi?",
     "aliases": [
-      "Where do I upload my task?",
-      "How do I send the project for review?",
-      "What is the submission process?"
+      "My laptop cannot join the wireless network",
+      "My phone will not connect to wireless internet",
+      "Wi-Fi connection keeps failing"
     ],
-    "answer": "The brief says a submission form will be shared in your WhatsApp group and that completed tasks should be submitted through that form. Follow the form's instructions carefully."
+    "answer": "Check that Wi-Fi is on and airplane mode is off, confirm you selected the right network, and restart the device. Check whether another device can connect to the same network. If only this device has a problem, follow its network troubleshooting guide."
   },
   {
-    "question": "What should I name my GitHub repository?",
+    "question": "My device says it is connected to Wi-Fi but there is no internet. What can I try?",
     "aliases": [
-      "What is the required repo name?",
-      "How do I name the project repository?",
-      "What should my GitHub project be called?"
+      "Connected without internet access",
+      "Wi-Fi connects but websites do not load",
+      "Wireless network has no internet"
     ],
-    "answer": "The brief gives this repository naming pattern: CodeAlpha_ProjectName. Replace ProjectName with the name of your task project."
+    "answer": "Check whether another device on the same network can access the internet. If none can, check your internet provider's service status and restart the modem or router using its manual. Avoid the factory-reset button unless your provider instructs you to use it."
   },
   {
-    "question": "Do I need to post my project on LinkedIn?",
+    "question": "How can I tell whether the Wi-Fi problem is my device or my router?",
     "aliases": [
-      "What do I need to share on LinkedIn?",
-      "Should I tag CodeAlpha?",
-      "Do I have to make a LinkedIn video?"
+      "Only one device has no Wi-Fi",
+      "All devices lost internet",
+      "Is my router or laptop causing the network problem?"
     ],
-    "answer": "The brief asks interns to share their internship status on LinkedIn and tag @CodeAlpha. It also asks for a LinkedIn video explaining the project with a link to the GitHub repository."
+    "answer": "Try connecting a second device to the same Wi-Fi. If other devices work, focus on the affected device. If none work, check the router and internet-provider status. Do not change router settings or factory-reset it as a first step."
   },
   {
-    "question": "What are the internship perks?",
+    "question": "What should I do if the router lights look unusual?",
     "aliases": [
-      "What benefits are included?",
-      "Do interns get a certificate or recommendation letter?",
-      "What do I receive after the internship?"
+      "My modem has a red blinking light",
+      "Router internet light keeps flashing",
+      "What do the lights on my router mean?"
     ],
-    "answer": "The brief lists an offer letter, a QR-verified completion certificate, a unique ID certificate, a recommendation letter based on performance, job opportunities or placement support, and resume-building support. Ask the coordinator about eligibility and details."
+    "answer": "Router lights mean different things on different models. Check the labels and light guide in the router manual. If the internet or warning light stays red or the connection remains down after a normal restart, contact your internet provider."
   },
   {
-    "question": "Where will the submission form be shared?",
+    "question": "My printer shows as offline. What should I check?",
     "aliases": [
-      "Where can I find the form?",
-      "Will the submission form be emailed?",
-      "Which group has the submission link?"
+      "Printer is not available",
+      "Computer cannot find the printer",
+      "Wireless printer disconnected"
     ],
-    "answer": "The brief says the submission form will be shared in your respective WhatsApp group. It does not include a direct form link."
+    "answer": "Make sure the printer is powered on and has no paper or ink warning. For a wireless printer, check that it and the computer are on the same network; for a cable connection, check both ends of the cable. Restart the printer and check the computer's print queue."
   },
   {
-    "question": "What is the deadline for the projects?",
+    "question": "How do I clear a stuck print job?",
     "aliases": [
-      "When should I finish the tasks?",
-      "What is the internship time frame?",
-      "How long do I have to complete the projects?"
+      "Printer queue is frozen",
+      "Documents are stuck waiting to print",
+      "Printer will not start the next job"
     ],
-    "answer": "The brief says to complete assigned projects within the mentioned time frame, but it does not give a date or duration. Check your internship messages or ask your coordinator for the deadline."
+    "answer": "Cancel the stuck job from the device's normal print-queue controls, then restart the printer and try printing a small test page. If the queue stays stuck, use the printer maker's support instructions for your operating system."
   },
   {
-    "question": "Does the brief say my GitHub repository must be public?",
+    "question": "What should I do if paper is jammed in my printer?",
     "aliases": [
-      "Can I make the repository private?",
-      "Does CodeAlpha require public source code?",
-      "Should I publish my repository publicly?"
+      "Printer has a paper jam",
+      "Paper is stuck inside the printer",
+      "How can I remove jammed paper?"
     ],
-    "answer": "The brief asks you to upload source code to GitHub but does not say whether the repository must be public or private. Confirm this with the coordinator, and never include API keys or private data in the repository."
+    "answer": "Turn the printer off and follow the model's manual. Remove only paper you can reach easily, pulling gently along the paper path. Do not force moving parts or use sharp tools. If paper is inaccessible, contact printer support."
   },
   {
-    "question": "Which translation APIs are suggested?",
+    "question": "What should I check if my phone will not charge?",
     "aliases": [
-      "How can I translate text in Task 1?",
-      "What API should I use for the translator project?",
-      "Does the brief mention Google Translate?"
+      "Phone is not charging when plugged in",
+      "Battery percentage does not go up",
+      "Charging cable is connected but nothing happens"
     ],
-    "answer": "The brief suggests a translation API such as Google Translate API or Microsoft Translator."
+    "answer": "Try a known-working, compatible cable, adapter, and outlet. Check the charging port visually, but do not insert metal objects or liquid. If the phone becomes unusually hot, the battery looks swollen, or the problem continues, stop charging it and seek qualified service."
   },
   {
-    "question": "What does the FAQ chatbot task require?",
+    "question": "Why does my phone battery drain quickly?",
     "aliases": [
-      "How should I build the FAQ bot?",
-      "What features does Task 2 need?",
-      "How does the chatbot match questions?"
+      "Phone battery does not last long",
+      "Battery percentage drops fast",
+      "How can I reduce battery drain?"
     ],
-    "answer": "The brief asks you to collect questions and answers for a topic or product, preprocess the text with an NLP library, match a user's question to the most similar FAQ using cosine similarity or intent matching, and display the best answer. A chat interface is optional."
+    "answer": "Check battery usage in the phone's settings to see which apps use the most power. Lower screen brightness, close apps you are not using, and install updates from the official system settings or app store. If the phone is swollen or unusually hot, stop using and charging it and arrange service."
   },
   {
-    "question": "What does the object detection and tracking task require?",
+    "question": "What should I do if a device battery is swollen or very hot?",
     "aliases": [
-      "How do I do Task 4?",
-      "What are the computer vision project requirements?",
-      "Which tracker can I use?"
+      "Phone battery is bulging",
+      "Laptop battery looks puffy",
+      "Device is overheating while charging"
     ],
-    "answer": "The brief asks for video input from a webcam or video file, object detection with a pretrained model such as YOLO or Faster R-CNN, bounding boxes on frames, object tracking with an algorithm such as SORT or Deep SORT, and labels with tracking IDs."
+    "answer": "Stop using and charging the device. Do not press, puncture, remove, or open the battery. Keep it away from flammable materials if you can do so safely, and arrange qualified repair or follow the manufacturer's safety guidance. If there is smoke or fire, move away and contact emergency services."
+  },
+  {
+    "question": "What can I try if my Bluetooth device will not pair?",
+    "aliases": [
+      "Headphones do not connect over Bluetooth",
+      "Bluetooth pairing fails",
+      "Phone cannot find my wireless speaker"
+    ],
+    "answer": "Make sure both devices are charged, nearby, and have Bluetooth enabled. Turn Bluetooth off and on, then try pairing again using the device manuals. If the device was paired before, remove that pairing from the normal Bluetooth settings and pair it again."
+  },
+  {
+    "question": "What should I check if there is no sound from my device?",
+    "aliases": [
+      "Laptop speakers are silent",
+      "Phone has no audio",
+      "I cannot hear sound from my headphones"
+    ],
+    "answer": "Check the volume and mute controls, confirm the correct speaker or headphone output is selected, and check the volume inside the app. Disconnect and reconnect external speakers or headphones, then restart the app."
+  },
+  {
+    "question": "My laptop screen is black but the power light is on. What can I try?",
+    "aliases": [
+      "Computer turns on but display is blank",
+      "Laptop screen stays black",
+      "Power light is on but nothing appears"
+    ],
+    "answer": "Connect the laptop to its charger and wait briefly, then check screen brightness and whether an external display is connected. If available, try a known-working external monitor. Use only the manufacturer's restart procedure; if the screen stays blank, arrange device support."
+  },
+  {
+    "question": "What should I do if my screen is flickering?",
+    "aliases": [
+      "Laptop display keeps flashing",
+      "Monitor image flickers",
+      "Phone screen is blinking"
+    ],
+    "answer": "Restart the device and disconnect external display cables or accessories to see whether the flicker stops. Check for system updates in the built-in settings. If the screen is physically damaged or flickering continues, back up important data if possible and arrange qualified repair."
+  },
+  {
+    "question": "What can I do if an app keeps crashing or freezing?",
+    "aliases": [
+      "Application closes unexpectedly",
+      "Program stops responding",
+      "Phone app freezes every time I open it"
+    ],
+    "answer": "Close and reopen the app, restart the device, and check for updates from the official app store or built-in updater. Before clearing app data or reinstalling, check the app's support guidance and make sure important data is backed up."
+  },
+  {
+    "question": "What should I do when my device storage is full?",
+    "aliases": [
+      "Phone says storage space is low",
+      "Laptop has no disk space left",
+      "How can I free up device storage?"
+    ],
+    "answer": "Review the storage breakdown in system settings. Back up important photos and files before removing anything, and delete only items you recognize. Use the device's built-in storage recommendations rather than unfamiliar cleanup apps."
+  },
+  {
+    "question": "What should I check if the camera or microphone is not working?",
+    "aliases": [
+      "Webcam is not detected",
+      "Microphone does not pick up sound",
+      "Video call cannot use my camera"
+    ],
+    "answer": "Check for a physical camera shutter or microphone mute switch, confirm the correct camera or microphone is selected in the app, and review that app's permission in system settings. Close other apps that may be using the device and restart the app."
+  },
+  {
+    "question": "What should I do if my keyboard or trackpad stops responding?",
+    "aliases": [
+      "Laptop keys do not work",
+      "Touchpad will not move the pointer",
+      "Keyboard is not typing"
+    ],
+    "answer": "Restart the device and disconnect external keyboards, mice, or USB accessories to narrow down the issue. Check whether a keyboard or touchpad lock setting was enabled. Clean only as described in the device manual, and arrange service if the built-in controls still do not respond."
+  },
+  {
+    "question": "How can I reduce laptop overheating?",
+    "aliases": [
+      "Computer gets very hot",
+      "Laptop fan is loud and the device is hot",
+      "Laptop overheats during use"
+    ],
+    "answer": "Use the laptop on a hard, flat surface with its vents unobstructed, and close apps you are not using. If it becomes too hot to touch, smells burnt, or keeps overheating, shut it down if safe and arrange qualified service. Do not open it to clean internal parts."
+  },
+  {
+    "question": "What should I do if liquid spills on my laptop or phone?",
+    "aliases": [
+      "Water got inside my device",
+      "I spilled a drink on my computer",
+      "Device got wet and will not work"
+    ],
+    "answer": "If safe, turn the device off and disconnect its charger or power cable. Do not turn it on, charge it, use heat, or put it in rice. Follow the manufacturer's liquid-damage guidance and contact qualified repair as soon as possible."
+  },
+  {
+    "question": "Why can I not see my Wi-Fi network in the list?",
+    "aliases": [
+      "Wireless network name is missing",
+      "My device cannot find the router",
+      "SSID does not appear"
+    ],
+    "answer": "Move closer to the router and check whether another device can see the network. Confirm Wi-Fi is enabled on your device and restart it. If the network is still missing for all devices, check the router manual or contact your internet provider rather than changing advanced settings."
   }
 ]

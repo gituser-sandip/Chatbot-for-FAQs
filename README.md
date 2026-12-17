@@ -1,8 +1,8 @@
-# CodeAlpha FAQ Chatbot
+# CodeAlpha Device Troubleshooting Chatbot
 
 **Internship task:** FAQ Chatbot for FAQs (Task 2)
 
-A Streamlit chatbot that matches questions against a small FAQ knowledge base. It uses NLTK to lowercase, tokenize, and stem text, then uses scikit-learn TF-IDF vectors and cosine similarity to choose a response. A similarity threshold provides a fallback when the best match is weak.
+A Streamlit chatbot that matches everyday device problems against a troubleshooting FAQ knowledge base. The starter examples cover laptops, Wi-Fi, printers, and phones. It uses NLTK to lowercase, tokenize, and stem text, then uses scikit-learn TF-IDF vectors and cosine similarity to choose a response. A similarity threshold provides a fallback when the best match is weak.
 
 ## Requirements
 
@@ -36,7 +36,7 @@ Edit `knowledge_base.json` or upload a UTF-8 JSON file in the sidebar. Use a lis
 ]
 ```
 
-The starter knowledge base is based on the internship brief supplied for this project. It intentionally tells users to confirm the task-count requirement because that brief contains conflicting wording.
+The starter knowledge base focuses on basic, non-destructive checks. It directs users to qualified repair for battery swelling, liquid damage, smoke, or burning smells. For device-specific steps, follow the manufacturer's manual.
 
 ## How matching works
 

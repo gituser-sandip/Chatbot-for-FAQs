@@ -120,7 +120,7 @@ def read_uploaded_records(uploaded_file: Any) -> list[dict[str, Any]]:
 
 def main() -> None:
     st.set_page_config(
-        page_title="Internship FAQ Assistant",
+        page_title="Device Troubleshooting Assistant",
         page_icon="C",
         layout="wide",
         initial_sidebar_state="expanded",
@@ -128,10 +128,10 @@ def main() -> None:
     inject_styles()
 
     st.markdown('<div class="eyebrow">CodeAlpha · AI Internship · Task 02</div>', unsafe_allow_html=True)
-    st.title("Internship FAQ assistant")
+    st.title("Device troubleshooting assistant")
     st.markdown(
-        '<p class="intro">Ask a question in plain English. The assistant cleans and stems the text, '
-        'then ranks the FAQ entries with TF-IDF and cosine similarity.</p>',
+        '<p class="intro">Describe a common problem with a laptop, phone, Wi-Fi connection, or printer. '
+        'The assistant cleans and stems the text, then ranks the FAQ entries with TF-IDF and cosine similarity.</p>',
         unsafe_allow_html=True,
     )
 
@@ -150,11 +150,11 @@ def main() -> None:
         st.divider()
         st.markdown("**Example questions**")
         st.markdown(
-            "- How many tasks do I need to complete?\n"
-            "- Where do I submit my project?\n"
-            "- What should I name my GitHub repository?"
+            "- My laptop will not connect to Wi-Fi\n"
+            "- My printer says it is offline\n"
+            "- My phone will not charge"
         )
-        st.caption("Edit `knowledge_base.json` to change the starter topic or wording.")
+        st.caption("Edit `knowledge_base.json` to change the FAQs or add another device type.")
 
     try:
         records = read_uploaded_records(uploaded_file) if uploaded_file else load_default_knowledge_base()
@@ -166,8 +166,8 @@ def main() -> None:
     top_left, top_right = st.columns([3, 1])
     with top_left:
         st.markdown(
-            '<div class="surface-note"><p><strong>Starter topic:</strong> CodeAlpha AI internship. '
-            'The sample FAQ flags details the source brief leaves unclear, so check them with your coordinator.</p></div>',
+            '<div class="surface-note"><p><strong>Starter topic:</strong> everyday device troubleshooting. '
+            'The sample covers laptops, Wi-Fi, printers, and phones. For swelling batteries, liquid damage, smoke, or burning smells, stop using the device and seek qualified repair.</p></div>',
             unsafe_allow_html=True,
         )
     with top_right:
@@ -177,7 +177,7 @@ def main() -> None:
         st.session_state.messages = [
             {
                 "role": "assistant",
-                "content": "Hi! Ask me about the internship tasks, project submission, GitHub naming, or the certificate criteria.",
+                "content": "Hi! Describe what is going wrong with your laptop, phone, Wi-Fi, or printer. I can suggest basic checks from the FAQ list.",
             }
         ]
 
@@ -193,7 +193,7 @@ def main() -> None:
         with st.chat_message(message["role"]):
             st.markdown(message["content"])
 
-    prompt = st.chat_input("Ask an internship question")
+    prompt = st.chat_input("Describe the device problem")
     if prompt:
         st.session_state.messages.append({"role": "user", "content": prompt})
         matched_record, score = matcher.match(prompt, threshold)
