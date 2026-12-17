@@ -1,0 +1,110 @@
+[
+  {
+    "question": "How many tasks do I need to complete for the certificate?",
+    "aliases": [
+      "What is the minimum number of tasks?",
+      "How many projects should I finish?",
+      "Can I complete two tasks or do I need three?"
+    ],
+    "answer": "The brief is inconsistent: one section says to complete any 2 or 3 tasks, while the completion note says a minimum of two or three. Please confirm the exact certificate requirement with your internship coordinator before submitting."
+  },
+  {
+    "question": "What AI tasks are listed in the brief?",
+    "aliases": [
+      "Which projects can I choose?",
+      "What are the four artificial intelligence tasks?",
+      "Tell me the available internship tasks"
+    ],
+    "answer": "The brief lists a language translation tool, an FAQ chatbot, AI music generation, and object detection with tracking. It says to complete tasks from your domain."
+  },
+  {
+    "question": "How should I submit my completed project?",
+    "aliases": [
+      "Where do I upload my task?",
+      "How do I send the project for review?",
+      "What is the submission process?"
+    ],
+    "answer": "The brief says a submission form will be shared in your WhatsApp group and that completed tasks should be submitted through that form. Follow the form's instructions carefully."
+  },
+  {
+    "question": "What should I name my GitHub repository?",
+    "aliases": [
+      "What is the required repo name?",
+      "How do I name the project repository?",
+      "What should my GitHub project be called?"
+    ],
+    "answer": "The brief gives this repository naming pattern: CodeAlpha_ProjectName. Replace ProjectName with the name of your task project."
+  },
+  {
+    "question": "Do I need to post my project on LinkedIn?",
+    "aliases": [
+      "What do I need to share on LinkedIn?",
+      "Should I tag CodeAlpha?",
+      "Do I have to make a LinkedIn video?"
+    ],
+    "answer": "The brief asks interns to share their internship status on LinkedIn and tag @CodeAlpha. It also asks for a LinkedIn video explaining the project with a link to the GitHub repository."
+  },
+  {
+    "question": "What are the internship perks?",
+    "aliases": [
+      "What benefits are included?",
+      "Do interns get a certificate or recommendation letter?",
+      "What do I receive after the internship?"
+    ],
+    "answer": "The brief lists an offer letter, a QR-verified completion certificate, a unique ID certificate, a recommendation letter based on performance, job opportunities or placement support, and resume-building support. Ask the coordinator about eligibility and details."
+  },
+  {
+    "question": "Where will the submission form be shared?",
+    "aliases": [
+      "Where can I find the form?",
+      "Will the submission form be emailed?",
+      "Which group has the submission link?"
+    ],
+    "answer": "The brief says the submission form will be shared in your respective WhatsApp group. It does not include a direct form link."
+  },
+  {
+    "question": "What is the deadline for the projects?",
+    "aliases": [
+      "When should I finish the tasks?",
+      "What is the internship time frame?",
+      "How long do I have to complete the projects?"
+    ],
+    "answer": "The brief says to complete assigned projects within the mentioned time frame, but it does not give a date or duration. Check your internship messages or ask your coordinator for the deadline."
+  },
+  {
+    "question": "Does the brief say my GitHub repository must be public?",
+    "aliases": [
+      "Can I make the repository private?",
+      "Does CodeAlpha require public source code?",
+      "Should I publish my repository publicly?"
+    ],
+    "answer": "The brief asks you to upload source code to GitHub but does not say whether the repository must be public or private. Confirm this with the coordinator, and never include API keys or private data in the repository."
+  },
+  {
+    "question": "Which translation APIs are suggested?",
+    "aliases": [
+      "How can I translate text in Task 1?",
+      "What API should I use for the translator project?",
+      "Does the brief mention Google Translate?"
+    ],
+    "answer": "The brief suggests a translation API such as Google Translate API or Microsoft Translator."
+  },
+  {
+    "question": "What does the FAQ chatbot task require?",
+    "aliases": [
+      "How should I build the FAQ bot?",
+      "What features does Task 2 need?",
+      "How does the chatbot match questions?"
+    ],
+    "answer": "The brief asks you to collect questions and answers for a topic or product, preprocess the text with an NLP library, match a user's question to the most similar FAQ using cosine similarity or intent matching, and display the best answer. A chat interface is optional."
+  },
+  {
+    "question": "What does the object detection and tracking task require?",
+    "aliases": [
+      "How do I do Task 4?",
+      "What are the computer vision project requirements?",
+      "Which tracker can I use?"
+    ],
+    "answer": "The brief asks for video input from a webcam or video file, object detection with a pretrained model such as YOLO or Faster R-CNN, bounding boxes on frames, object tracking with an algorithm such as SORT or Deep SORT, and labels with tracking IDs."
+  }
+]
